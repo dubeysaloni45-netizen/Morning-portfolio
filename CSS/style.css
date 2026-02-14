@@ -297,7 +297,7 @@ nav ul li a:hover::after {
 
 /* Services */
 
-#serices h1 {
+#services h1 {
     color: red;
     text-align: center;
     margin-top: 30px;
@@ -335,7 +335,7 @@ nav ul li a:hover::after {
     border: 2px solid blue;
     transition: 0.5 ease-in-out;
     text-align: justify;
-    padding: 20px;
+    padding: 10px;
 }
 
 .services-box:hover {
@@ -344,28 +344,29 @@ nav ul li a:hover::after {
 }
 
 .services-box h3 {
-    font-size: 25px;
+    font-size: 20px;
     color: white;
 }
 
 .services-box h2 {
     color: red;
+    font-size: 20px;
 }
 
 .services-box p {
     color: white;
-    padding: 20px;
+    padding: 10px;
 }
 
 /* Project  Section */
 
-#project h1 {
+#projects h1{
     color: red;
     text-align: center;
     margin: 15px;
 }
 
-#project hr {
+#projects hr{
     height: 6px;
     width: 70%;
     background-color: red;
