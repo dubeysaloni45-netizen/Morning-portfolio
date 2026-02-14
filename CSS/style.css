@@ -93,7 +93,7 @@ nav ul li a:hover::after {
 
 .typing span::before {
     color: crimson;
-    content: "I an frontend developer";
+    content: "I am frontend developer";
     animation: changeText 8s infinite
 }
 
